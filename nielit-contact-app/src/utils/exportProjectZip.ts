@@ -151,6 +151,6 @@ export async function pushProjectToGitHub(options: GitHubPushOptions): Promise<G
   };
 }
 
-export async async function checkGitHubBuildStatus(_options: BuildStatusOptions): Promise<BuildStatusResult | null> {
+export async function checkGitHubBuildStatus(_options: BuildStatusOptions): Promise<BuildStatusResult | null> {
   return null;
 }
