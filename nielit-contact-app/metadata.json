@@ -1,0 +1,6 @@
+{
+  "name": "NIELIT Contact",
+  "description": "NIELIT Gorakhpur campus portal preview with launch animation, Supabase Storage integration, REST API client, and Flutter APK patch export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

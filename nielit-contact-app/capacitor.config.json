@@ -1,0 +1,10 @@
+{
+  "appId": "in.ac.nielit.gkp.contact",
+  "appName": "NIELIT Contact",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#12344E",
+    "allowMixedContent": true
+  }
+}
